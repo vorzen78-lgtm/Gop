@@ -21,7 +21,7 @@ const client = new Client({
 });
 
 const PREFIX = '!';
-const MAX_QUESTS = 5;
+const MAX_QUESTS = 50;
 const QUEST_COOLDOWN_MS = 15_000;
 const userData = new Map();
 const cooldowns = new Map();
